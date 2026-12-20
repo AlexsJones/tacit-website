@@ -1,6 +1,6 @@
 # Tacit
 
-A living language for AI agents. The first CIEL: a collective intelligence evolution language.
+Goals as code for AI agents: a small language that holds an agent to a goal people wrote, records every step, and carries on after a crash.
 
 https://alexsjones.github.io/tacit-website/
 
